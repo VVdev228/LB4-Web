@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Керування задачами</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-wrapper">
+    <h1>To-Do List</h1>
+
+    <div class="todo-card">
+      <form class="todo-form" id="todoForm" autocomplete="off">
+        <label class="visually-hidden" for="taskInput">Нова задача</label>
+        <input type="text" id="taskInput" placeholder="Task" aria-label="Опис нової задачі">
+        <button type="submit" id="addTaskBtn" aria-label="Додати задачу">
+          <span aria-hidden="true">+</span>
+        </button>
+      </form>
+
+      <ul id="tasksList" class="todo-list" aria-live="polite"></ul>
+      <p id="emptyState" class="todo-empty">Список задач порожній.</p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
